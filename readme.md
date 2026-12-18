@@ -2,7 +2,7 @@
 
 A guide to unlocking the NumWorks N0120 graphing calculator and gaining full control over its hardware.
 
-** This repo is only for educational purposes, except cheating. Don't cheat. **
+** This repo is only for educational purposes. If you need to cheat you are also to dumb to unlock your numworks**
 ---
 
 ## Table of Contents
